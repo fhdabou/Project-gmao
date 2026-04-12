@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Solution>
+  <Projects>
+    <Project>
+      <ProjectName>Project-gmao</ProjectName>
+      <ProjectFile>Project-gmao.csproj</ProjectFile>
+      <Folders>
+        <Folder>Controllers</Folder>
+        <Folder>Models</Folder>
+        <Folder>Views</Folder>
+        <Folder>Data</Folder>
+        <Folder>Services</Folder>
+        <Folder>wwwroot</Folder>
+      </Folders>
+    </Project>
+  </Projects>
+</Solution>
